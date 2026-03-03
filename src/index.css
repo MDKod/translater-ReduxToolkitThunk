@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+	button {
+		@apply cursor-pointer disabled:cursor-not-allowed transition duration-300 hover:brightness-80;
+	}
+
+	textarea {
+		@apply w-full min-h-50 lg:min-h-75 text-zinc-100 lg:text-lg rounded-xl p-4 bg-zinc-900 border-2 border-zinc-800 focus:border-blue-500  focus:outline-none resize-none disabled:opacity-95 disabled:bg-zinc-700/50 disabled:border-zinc-700 disabled:placeholder:text-zinc-200;
+	}
+}
+
+@layer components {
+	.btn {
+		@apply text-xs text-zinc-400 flex gap-2;
+	}
+}
+
+/* Loader */
+/* From Uiverse.io by SilasRodrigues19 */ 
+.loader {
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: visible;
+}
+
+.loader span {
+  width: 40px;
+  height: 40px;
+  margin: -5px;
+  animation: dots_411 1.5s infinite ease-in-out;
+}
+
+.loader span:nth-child(1) {
+  -webkit-animation-delay: -.40s;
+  animation-delay: -.40s;
+}
+
+.loader span:nth-child(2) {
+  -webkit-animation-delay: -.25s;
+  animation-delay: -.25s;
+}
+
+.loader span:nth-child(3) {
+  -webkit-animation-delay: -.10s;
+  animation-delay: -.10s;
+}
+
+@keyframes dots_411 {
+  5% {
+    opacity: 0;
+  }
+
+  0%, 80%, 100% {
+    -webkit-transform: scale(0);
+    transform: scale(0);
+  }
+
+  40% {
+    -webkit-transform: scale(.8);
+    transform: scale(.8);
+  }
+}
